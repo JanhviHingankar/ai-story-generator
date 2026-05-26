@@ -29,4 +29,3 @@ Generates text across three different genres based on starting prompts:
 
 ## Submission Details
 - **GitHub Link:** https://github.com/JanhviHingankar/ai-story-generator
-- **Deployment Link:** N/A (Local terminal output)
