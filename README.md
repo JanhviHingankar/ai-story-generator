@@ -28,5 +28,5 @@ Generates text across three different genres based on starting prompts:
   - `temperature`: Adjusted the creativity of the text. E.g., increased temperature for the Horror and Space stories (0.85-0.9) for higher creativity, and lowered it for the Motivational paragraph (0.7) to keep the text more focused and deterministic.
 
 ## Submission Details
-- **GitHub Link:** [Please insert your GitHub repository URL here]
-- **Deployment Link:** [Please insert your Deployment/Spaces URL here, if applicable]
+- **GitHub Link:** https://github.com/JanhviHingankar/ai-story-generator
+- **Deployment Link:** N/A (Local terminal output)
